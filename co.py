@@ -7,3 +7,4 @@ if c >=150 :
 else :
 
  print("they are fail")
+ print ("we are students")
